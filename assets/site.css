@@ -2129,14 +2129,14 @@ html:has(.galleria[open]) {
   height: 48px;
   border: 1px solid var(--scrippella);
   border-radius: 14px;
+  background: var(--foglio);
   color: var(--scrippella);
-  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  transition: color 0.15s ease, border-color 0.15s ease;
 }
 
 .social-icone a:hover,
 .piede-social a:hover {
   border-color: var(--azione);
-  background: var(--tenue);
   color: var(--azione);
 }
 
