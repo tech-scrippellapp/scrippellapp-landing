@@ -2021,6 +2021,28 @@ html:has(.galleria[open]) {
   margin: 2px 0 0;
 }
 
+/* Canali social: icona e nome, stessa area di tocco delle email */
+.piede-social p {
+  margin: 0 0 2px;
+}
+
+.piede-social ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.piede-social a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding-block: 10px;
+  color: var(--testo);
+}
+
 /* area di tocco di 44 px anche sulle email (L-13) */
 .piede dd a {
   display: inline-block;
@@ -2068,6 +2090,7 @@ html:has(.galleria[open]) {
   }
 
   .piede-legale,
+  .piede-social,
   .piede-patrocinio {
     grid-column: 1 / -1;
   }
