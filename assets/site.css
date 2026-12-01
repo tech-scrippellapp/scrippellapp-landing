@@ -205,10 +205,24 @@ a:hover {
   justify-self: center;
 }
 
-.apri-menu {
+.testata-azioni {
+  display: flex;
   grid-column: 3;
   grid-row: 1;
   justify-self: end;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Sul telefono i social stanno nel menu */
+.testata-azioni .social-icone {
+  display: none;
+}
+
+@media (min-width: 900px) {
+  .testata-azioni .social-icone {
+    display: flex;
+  }
 }
 
 @media (min-width: 900px) {
@@ -246,7 +260,7 @@ a:hover {
     border-top: 1px solid var(--bordo);
   }
 
-  .apri-menu {
+  .testata-azioni {
     grid-column: 2;
   }
 }
@@ -266,7 +280,7 @@ a:hover {
     gap: 32px;
   }
 
-  .testata:has(.presentato[hidden]):has(.patrocinio-testata[hidden]) .apri-menu {
+  .testata:has(.presentato[hidden]):has(.patrocinio-testata[hidden]) .testata-azioni {
     display: none;
   }
 }
@@ -291,8 +305,19 @@ a:hover {
   color: var(--azione);
 }
 
+/* le icone non prendono passo e grassetto delle voci */
+.voci-in-fila .social-icone {
+  gap: 4px;
+  margin-left: auto;
+}
+
+.voci-in-fila .social-icone a {
+  display: inline-flex;
+  padding: 0;
+}
+
 .voci-in-fila .pulsante {
-  margin: 0 0 0 auto;
+  margin: 0;
 }
 
 /* Senza bottega principale il patrocinio prende il suo posto, a sinistra sulla riga del menu */
@@ -552,6 +577,35 @@ a:hover {
 .menu .pulsante {
   justify-content: center;
   margin-top: auto;
+}
+
+/* Social in fondo al menu, sopra "Provala" */
+.menu-social {
+  margin-top: auto;
+}
+
+.menu-social p {
+  margin: 0 0 4px;
+  color: var(--secondario);
+  font-size: 0.9375rem;
+}
+
+.menu .menu-social ul {
+  display: flex;
+  flex-direction: column;
+}
+
+.menu .menu-social li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding-block: 10px;
+  border: 0;
+  font-size: 1rem;
+}
+
+.menu .menu-social ~ .pulsante {
+  margin-top: 0;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -1914,6 +1968,63 @@ html:has(.galleria[open]) {
   outline-color: var(--scrippella);
 }
 
+/* Seguici: dopo l'invito a scriverci, prima dell'uscita il canale per le novità */
+.finale-social {
+  margin-top: 56px;
+  padding-top: 40px;
+  border-top: 1px solid var(--secondario);
+}
+
+.finale-social h3 {
+  font-family: var(--font-titoli);
+  font-size: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+  line-height: 1.2;
+}
+
+.finale-social p {
+  margin-top: 12px;
+}
+
+.finale-social ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.finale-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 14px 24px;
+  border: 1px solid var(--finale-testo);
+  border-radius: 14px;
+  color: var(--carta);
+  font-weight: 700;
+  text-decoration: none;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.finale-social a:hover {
+  border-color: var(--scrippella);
+  color: var(--scrippella);
+}
+
+/* Sul telefono un pulsante per riga, larghi come l'invito */
+@media (max-width: 599px) {
+  .finale-social ul {
+    flex-direction: column;
+  }
+
+  .finale-social a {
+    width: 100%;
+  }
+}
+
 .pulsante-oro {
   background: var(--scrippella);
   color: var(--testo);
@@ -1985,6 +2096,40 @@ html:has(.galleria[open]) {
   font-size: 1.125rem;
 }
 
+/* ───── Social: solo icone, area di tocco di 44 px (testata e piede) ───── */
+
+.social-icone,
+.piede-social ul {
+  display: flex;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.social-icone a,
+.piede-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: var(--testo);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.social-icone a:hover,
+.piede-social a:hover {
+  background: var(--tenue);
+  color: var(--azione);
+}
+
+/* le icone partono a filo del marchio */
+.piede-social ul {
+  margin-left: -11px;
+}
+
 /* ───── Piede ───── */
 
 .piede {
@@ -2019,28 +2164,6 @@ html:has(.galleria[open]) {
 
 .piede dd {
   margin: 2px 0 0;
-}
-
-/* Canali social: icona e nome, stessa area di tocco delle email */
-.piede-social p {
-  margin: 0 0 2px;
-}
-
-.piede-social ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 24px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.piede-social a {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding-block: 10px;
-  color: var(--testo);
 }
 
 /* area di tocco di 44 px anche sulle email (L-13) */
@@ -2084,13 +2207,18 @@ html:has(.galleria[open]) {
     align-items: start;
   }
 
+  .piede-social {
+    grid-column: 1;
+  }
+
   .piede dl {
+    grid-column: 2;
+    grid-row: 1 / span 2;
     grid-template-columns: repeat(2, auto);
     justify-content: end;
   }
 
   .piede-legale,
-  .piede-social,
   .piede-patrocinio {
     grid-column: 1 / -1;
   }
