@@ -99,8 +99,9 @@ Le impronte SHA-256 in `assetlinks.json` non sono segrete. Ci sono quella di deb
 
 L'anteprima su WhatsApp si prova incollando il link in una chat. WhatsApp tiene in memoria le anteprime: dopo un cambio dell'immagine conviene provare con `?v=2` in fondo al link.
 
-## Quando l'app è sugli store
+## L'app sugli store (dal 19 dicembre 2026)
 
-- In `index.html` la riga "Gratis, presto su App Store e Google Play" lascia il posto ai badge ufficiali di Apple e Google, presi dalle loro pagine per i badge e collegati alle schede.
+- In `index.html` i badge ufficiali di Apple e Google (`assets/badge-app-store.svg`, `assets/badge-google-play.png`, gli stessi del Reel «Fuochi accesi») stanno in apertura e nell'invito finale (`#scarica`), alti 56 px come i pulsanti e collegati alle schede: non si ridisegnano né si ricolorano. "Scarica" in testata e nel menu porta all'invito finale. Su iPhone Safari mostra il banner dell'App Store (`apple-itunes-app`).
+- La CTA della pagina Facebook punta alla home del sito.
 - App Store Connect e Google Play Console: sito `https://www.scrippellapp.it/`, informativa `https://www.scrippellapp.it/privacy.html`. Google Play chiede anche l'indirizzo di `elimina-account.html`.
 - Google Search Console: proprietà `www.scrippellapp.it` e invio di `sitemap.xml`.
