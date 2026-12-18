@@ -749,6 +749,28 @@ a:hover {
   margin-top: 0;
 }
 
+/* Badge ufficiali degli store: stessa altezza del pulsante, mai ridisegnati né ricolorati */
+.store {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+}
+
+.store a {
+  display: block;
+  border-radius: 10px;
+}
+
+.store img {
+  display: block;
+  width: auto;
+  height: 56px;
+}
+
+.store-finale {
+  margin-top: 36px;
+}
+
 @media (min-width: 1000px) {
   .apertura-griglia {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
