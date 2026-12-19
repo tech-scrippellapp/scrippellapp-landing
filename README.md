@@ -104,4 +104,4 @@ L'anteprima su WhatsApp si prova incollando il link in una chat. WhatsApp tiene 
 - In `index.html` i badge ufficiali di Apple e Google (`assets/badge-app-store.svg`, `assets/badge-google-play.png`, gli stessi del Reel «Fuochi accesi») stanno in apertura e nell'invito finale (`#scarica`), alti 56 px come i pulsanti e collegati alle schede: non si ridisegnano né si ricolorano. "Scarica" in testata e nel menu porta all'invito finale. Su iPhone Safari mostra il banner dell'App Store (`apple-itunes-app`).
 - La CTA della pagina Facebook punta alla home del sito.
 - App Store Connect e Google Play Console: sito `https://www.scrippellapp.it/`, informativa `https://www.scrippellapp.it/privacy.html`. Google Play chiede anche l'indirizzo di `elimina-account.html`.
-- Google Search Console: proprietà `www.scrippellapp.it` e invio di `sitemap.xml`.
+- Google Search Console (account tech@scrippellapp.it): proprietà `https://www.scrippellapp.it/` verificata il 19 dicembre col file `google40ea2fb42f3b35c3.html`, che non si toglie; `sitemap.xml` inviata e letta. Quando cambia una pagina, si aggiorna il suo `lastmod`.
