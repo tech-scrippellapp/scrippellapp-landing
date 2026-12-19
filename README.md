@@ -103,4 +103,4 @@ L'anteprima su WhatsApp si prova incollando il link in una chat. WhatsApp tiene 
 
 - In `index.html` la riga "Gratis, presto su App Store e Google Play" lascia il posto ai badge ufficiali di Apple e Google, presi dalle loro pagine per i badge e collegati alle schede.
 - App Store Connect e Google Play Console: sito `https://www.scrippellapp.it/`, informativa `https://www.scrippellapp.it/privacy.html`. Google Play chiede anche l'indirizzo di `elimina-account.html`.
-- Google Search Console: proprietà `www.scrippellapp.it` e invio di `sitemap.xml`.
+- Google Search Console (account tech@scrippellapp.it): proprietà `https://www.scrippellapp.it/` verificata il 19 dicembre col file `google40ea2fb42f3b35c3.html`, che non si toglie; `sitemap.xml` inviata e letta. Quando cambia una pagina, si aggiorna il suo `lastmod`.
